@@ -23,7 +23,7 @@ Projede harici bir Python kütüphanesi gerekmez; Python standart kütüphanesin
 1. Python'un (3.8 veya üzeri) sisteminizde kurulu olduğundan emin olun.
 2. Proje klasörüne gidin:
    ```bash
-   cd C:\Users\Efe Musaoğlu\Desktop\modern-pomodoro
+   cd modern-pomodoro
    ```
 3. Uygulamayı başlatın:
    ```bash
